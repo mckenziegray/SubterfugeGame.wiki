@@ -25,7 +25,7 @@ At the end of the execution phase, the round ends and a new round begins.
 ### Example Play
 The following is an example of how a particular game might play out.
 
-1. On day 1, you decide to try to gather as much information as possible, choosing the Hacker, Interrogator, and Sentry to act. You have the Hacker target agent GL-473, the Interrogator target VM-754, and the Sentry target VM-754. 
+1. On day 1, you decide to try to gather as much information as possible, choosing the Hacker, Interrogator, and Sentry to act. You have the Interrogator target GL-473, and you have the Hacker and Sentry both target VM-754. 
 2. At the end of the action phase, the Hacker reports that VM-754 is an infiltrator, the Interrogator reports that GL-473 is either the Drudge or the Convoy, and the Sentry reports that VM-754 was visited by JB-380. You also learn that the Cut-out, ZW-930, was killed by the Android, and the Raven, UI-561, was killed by the Drudge.
 3. During the execution phase, you decide to execute VM-754, since the Hacker reported that they were an infiltrator. However, upon execution, you learn that VM-754 was actually the Medic.
 4. Day 2 begins. You realize that VM-754 must've been framed by the Fabricator. Fortunately, thanks to the Sentry, you know that the only visitor that VM-754 had was JB-380. Deducing that JB-380 therefore must be the Fabricator, you target JB-380 with the Assassin. You also select the Hacker and Interrogator again, this time selecting SV-874 and GI-673 as their respective targets.
@@ -35,8 +35,8 @@ The following is an example of how a particular game might play out.
 8. At the end of the action phase, the Interrogator reports that PO-296 could be the Android, Assassin, or Sentry, and the Sentry reports that SV-874 was visited by SZ-098. You also learn that the Sleeper, LG-214, was killed by the Android, and the Assassin, SV-874, was killed by the Mastermind.
 9. During the execution phase, you decide to execute SZ-098, since the Sentry reported that they were the only agent to visit the now-dead SV-874 that round. Upon execution, you learn that SZ-098 was the Mastermind.
 10. Day 4 begins. You again select only the Interrogator and Sentry with new targets.
-11. At the end of the action phase, the Interrogator reports that they were prevented from acting that round and do not hear from the Sentry. You also learn that the Sentry, FB-479, was killed by the Android.
-12. You remember that the Interrogator had previously reported that PO-296 was either the Android, Assassin, or Sentry. Now that the Assassin and Sentry are both dead, you conclude that PO-296 must be the Android and have them executed. You were correct.
+11. At the end of the action phase, the Interrogator reports that they were prevented from acting that round, and you do not hear from the Sentry. You also learn that the Sentry, FB-479, was killed by the Android.
+12. You remember that the Interrogator had previously reported that PO-296 was either the Android, Assassin, or Sentry. Now that the Assassin and Sentry are both dead, you conclude that PO-296 must be the Android and have them executed. Upon execution, you learn that you were correct.
 13. Now that the Drudge, Mastermind, and Android are all dead, you win!
 
 ## Strategy
