@@ -40,3 +40,10 @@ The following is an example of how a particular game might play out.
 13. Now that the Drudge, Mastermind, and Android are all dead, you win!
 
 ## Strategy
+In Subterfuge, information is your most valuable resource. To that end, the Hacker and Interrogator are arguably your most valuable units. You'll want to use both of them nearly every round as long as they're alive. The Sentry can also help with gathering information, but they do so less reliably than the Hacker or Interrogator. (As the game progresses and agents die off, the Sentry becomes much more useful.)
+
+Other units become useful depending on the situation. If you know for sure that a given unit is an enemy, use the Assassin; if you think they _might_ be an enemy (especially the Drudge), use the Marshal or Swallow/Raven; if you know or think they are one of your units, use the Convoy or Medic. When in doubt, though, focus on gathering information.
+
+Executions are your primary means of dispatching enemy agents and therefore your primary means of winning the game. However, don't be afraid to skip an execution if you feel you don't have enough information to confidently kill off an enemy. Similarly, don't be afraid to pick only one or two agents to act on a given round: there are plenty of situations where you could end up shooting yourself in the foot if you pick the wrong targets for certain agents. On the other hand, desperate times call for desperate measures; there may be instances where you have to take a shot in the dark and target or execute someone without full confidence of their identity.
+
+Otherwise, this game is all about vigilance and shrewd decision-making. Pay close attention to all of the information you receive and use process-of-elimination to figure out who's who. Good luck, have fun, and happy spying!
