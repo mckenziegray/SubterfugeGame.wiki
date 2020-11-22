@@ -10,8 +10,8 @@ The Assassin cannot kill the Mastermind, Android, or Sleeper.
 ### Convoy
 #### Action
 When selected, the Convoy will protect their target from death. If their target is attacked, the Convoy sacrifices themself in order to save their target.
-#### Special Interactions
-The Convoy can protect themself. In this case, if the Convoy is attacked, both the Convoy and their attacker will die.
+#### Restrictions
+The Convoy cannot protect themself.
 
 ### Hacker
 #### Action
