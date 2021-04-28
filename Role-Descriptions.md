@@ -23,7 +23,7 @@ When selected, the Hacker will gather information about their target. In general
 
 ### Interrogator
 #### Action
-When selected, the Interrogator will gather information about their target. In general, the Interrogator will identify one of 2 or 3 possible roles that their target might be. 
+When selected, the Interrogator will gather information about their target. In general, the Interrogator will identify 2 or 3 possible roles that their target might be. 
 #### Special Interactions
 If their target was framed by the Fabricator that round, the Interrogator will not be able to identify their target's role but will indicate that their target was framed.
 
