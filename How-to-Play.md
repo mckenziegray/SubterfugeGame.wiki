@@ -16,7 +16,7 @@ The round begins with the selection phase. During this phase, you select up to t
 After the selection phase, the action phase begins. During this phase, each agent attempts to perform their designated action (see the [Role Descriptions](https://github.com/mckenziegray/SubterfugeGame/wiki/Role-Descriptions) page to learn what each role does). At the end of the action phase, you will see the results of the round, including what your agents accomplished and which agents were killed.
 
 ### Execution Phase
-After the action phase, the execution phase begins. During this phase, you may select up to one (1) agent to execute. If an agent is selected for execution, they die immediately; there is no way to avoid execution. Agents are selected for execution based on their codename, so you will not intrinsically know who is an enemy.
+After the action phase, the execution phase begins. During this phase, you may select up to one (1) agent to execute. If an agent is selected for execution, they die immediately; there is no way for the selected agent to avoid execution. Agents are selected for execution based on their codename, so you will not intrinsically know who is an enemy.
 
 If you inadvertently execute one of your loyal agents, they, like any dead agent, will no longer be able to take their action. Additionally, beware that there may be extra consequences for executing neutral agents (see [Role Descriptions](https://github.com/mckenziegray/SubterfugeGame/wiki/Role-Descriptions) to learn more).
 
