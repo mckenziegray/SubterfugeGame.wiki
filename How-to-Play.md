@@ -2,7 +2,7 @@
 ## Objective
 You are the head of an intelligence agency that has been infiltrated by a group of enemy spies who are trying to destroy the agency from the inside. Your mission is to eliminate the infiltrators before they wipe out your agents.
 
-You win the game if you are able to eliminate the Android, the Drudge, and the Mastermind, as these are the only killing units. You lose the game if all of your agents are killed before that happens.
+You win the game if you are able to eliminate the Android, the Drudge, and the Mastermind, as these are the only enemy units with the ability to kill. You lose the game if all of your agents are killed before that happens.
 
 ## Gameplay
 The primary challenge of Subterfuge is in identifying which agents are the infiltrators and which are loyal to you. Each agent may be identified in one of two ways: their role and their codename. At the start of the game, however, you won't know which codenames go with which roles. It's up to you to figure that out.
